@@ -12,6 +12,27 @@ The project adheres to a :ref:`code of conduct <code-of-conduct>` that
 maintainers, contributors and community members are expected to follow in all
 online and offline communication.
 
+AI Policy
+---------
+
+.. note::
+   In the context of this document, the term "AI" refers to the use of neural
+   networks (whether LLMs, diffusion models or otherwise) for the purpose of
+   generating code, text, images or other forms of media ("Generative AI").
+
+libcamera does not accept contributions made with generative AI.
+
+In particular, the project does not accept
+
+* Usage of AI to generate code, documentation, commit messages, bug reports or
+  any other material used in human-to-human communication, in full or in part
+
+* Usage of AI agents to interact with the project's infrastructure (mailing
+  lists, chat rooms, Git forges, ...)
+
+For more information, and the rationale for this policy, see the
+:ref:`detailed AI policy <ai-policy>`.
+
 Mailing List
 ------------
 
@@ -164,4 +185,5 @@ By making a contribution to this project, I certify that:
    :hidden:
 
    Code of Conduct <code-of-conduct>
+   AI Policy <ai-policy>
    Coding Style <coding-style>
