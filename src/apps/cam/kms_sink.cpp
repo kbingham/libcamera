@@ -8,7 +8,6 @@
 #include "kms_sink.h"
 
 #include <array>
-#include <algorithm>
 #include <assert.h>
 #include <iostream>
 #include <limits.h>
