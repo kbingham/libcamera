@@ -176,7 +176,11 @@ create_abi_dump() {
 			"$version" \
 			"$install"
 
+		CPP_STD=$(jq -r '.[] | select(.name == "cpp_std") | .value' \
+			  "$build/meson-info/intro-buildoptions.json")
+
 		abi-compliance-checker \
+			-gcc-options "-std=$CPP_STD" \
 			-lib libcamera \
 			-v1 "$version" \
 			-dump "$install/libcamera-abi-dump.xml" \
